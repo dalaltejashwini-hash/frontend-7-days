@@ -1,0 +1,26 @@
+.body{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 10px 40px;
+    
+     
+}
+.box1{
+    height: 300px;
+    width: 200px;
+    border: 1px solid rgb(0, 0, 0);
+    background-color: rgb(255, 145, 0);
+     box-shadow: 10px 5px 5px rgb(197, 195, 195);
+     border-radius: 8px;
+     
+}
+
+.box1 img{
+    width: 200px;
+    height: 180px;
+}
+
+.box1 .info{
+    padding-left: 10px;
+}
